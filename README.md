@@ -3,7 +3,7 @@ For Computers as a Medium final assignment DIG3480
 
 Windows Build Zip file link (a Google Drive shared link): https://drive.google.com/file/d/1c62GUP-fOtrnHvmNZO1ba4MHPPFJbqD8/view?usp=sharing
  
-Playthrough video link (a Youtube unlisted video link):
+Playthrough video link (a Youtube unlisted video link): https://youtu.be/IgYM0guiqCY
 
 # Who are your team members? 
 I worked alone on the final assignment.
