@@ -13,7 +13,7 @@ I coded all the new scripts for the major and minor modifications.
 
 # What are the modifications you made to the game?
 Minor modification: book prompt:
-I created a script for the book in the starter room to display a prompt text that tells the player to “Press [F] to read” when they get near the book. When players press F, the book content will appear as text ui.\
+I created a script for the book in the starter room to display a prompt text that tells the player to “Press [F] to read” when they get near the book. When players press F, the book content will appear as text ui.
 
 
 
