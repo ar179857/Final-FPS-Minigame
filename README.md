@@ -12,10 +12,12 @@ I worked alone on the final assignment.
 I coded all the new scripts for the major and minor modifications.
 
 # What are the modifications you made to the game?
-Minor modification: book prompt:
+
+#Minor modification: book prompt:
 I created a script for the book in the starter room to display a prompt text that tells the player to “Press [F] to read” when they get near the book. When players press F, the book content will appear as text ui.
 
-# Major Modification: Sprint burst and cooldown:
+# Major Modification: 
+Sprint burst and cooldown:
 I created a stamina script to create the max stamina, how fast the stamina depletes, and how fast it regens. I modified the PlayerController script to modify the new stamina mechanics for the player. I also added a stamina bar ui script to display the stamina 
 
 # What's the biggest challenge you have so far?
